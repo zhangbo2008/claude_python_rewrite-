@@ -75,3 +75,4 @@ OPENAI_API_KEY=sk-xxx mini-claude-py --api-base https://api.openai.com/v1 --mode
 - `openai` — OpenAI SDK（兼容后端）
 - `rich` — 终端彩色输出
 "# claude_python_rewrite-" 
+"# claude_python_rewrite-" 
